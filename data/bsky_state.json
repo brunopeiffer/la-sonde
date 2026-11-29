@@ -1,16 +1,11 @@
 {
-  "day": "2026-11-28",
+  "day": "2026-11-29",
   "asOf": "2026-11-26",
   "lastSurvey": "20261125_1126_op_ag1",
-  "postedAt": "2026-11-28T14:09:14.319Z",
-  "uri": "at://did:plc:lex3hqga4vdth7qlhbfwbtue/app.bsky.feed.post/3n3euwgormo2g",
-  "format": "focus",
+  "postedAt": "2026-11-29T14:11:45.681Z",
+  "uri": "at://did:plc:lex3hqga4vdth7qlhbfwbtue/app.bsky.feed.post/3n3hfjulgqu2z",
+  "format": "instituts",
   "history": [
-    {
-      "at": "2026-10-26T05:41:37.511Z",
-      "format": "classement",
-      "hash": "2aab02fd20df"
-    },
     {
       "at": "2026-10-27T05:39:09.449Z",
       "format": "duels",
@@ -155,6 +150,11 @@
       "at": "2026-11-28T14:09:14.319Z",
       "format": "focus",
       "hash": "06d1782f1e85"
+    },
+    {
+      "at": "2026-11-29T14:11:45.681Z",
+      "format": "instituts",
+      "hash": "ae5dc1bdbe8a"
     }
   ]
 }
