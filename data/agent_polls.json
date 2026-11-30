@@ -1782,6 +1782,101 @@
           }
         }
       ]
+    },
+    {
+      "survey": "20261124_1126_cl_ag1",
+      "institute": "Cluster17",
+      "sponsor": "Politico",
+      "start": "2026-11-24",
+      "end": "2026-11-26",
+      "n": 1534,
+      "round": 1,
+      "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf",
+      "foundAt": "2026-11-30",
+      "hypotheses": [
+        {
+          "label": "Hypothèse 1",
+          "results": {
+            "NA": 0.5,
+            "JLM": 20,
+            "FRo": 2,
+            "MT": 2,
+            "RG": 9,
+            "DV": 3,
+            "EP": 8,
+            "GA": 2.5,
+            "NP": 2,
+            "TR": 2,
+            "DL": 10,
+            "BR": 5,
+            "FA": 1.5,
+            "NDA": 2,
+            "MLP": 28.5,
+            "EZ": 2
+          }
+        },
+        {
+          "label": "Hypothèse 2",
+          "results": {
+            "NA": 0.5,
+            "JLM": 21,
+            "FRo": 2,
+            "MT": 2,
+            "RG": 10,
+            "DV": 3,
+            "EP": 8.5,
+            "GA": 2.5,
+            "DL": 11,
+            "BR": 5.5,
+            "NDA": 2.5,
+            "MLP": 29,
+            "EZ": 2.5
+          }
+        },
+        {
+          "label": "Hypothèse 3",
+          "results": {
+            "NA": 0.5,
+            "JLM": 21,
+            "FRo": 2,
+            "MT": 2.5,
+            "RG": 11,
+            "EP": 12,
+            "DL": 14,
+            "NDA": 3,
+            "MLP": 31,
+            "EZ": 3
+          }
+        },
+        {
+          "label": "Hypothèse 4",
+          "results": {
+            "NA": 0.5,
+            "JLM": 22,
+            "FRo": 2.5,
+            "MT": 2.5,
+            "RG": 13,
+            "EP": 15.5,
+            "NDA": 3.5,
+            "MLP": 35,
+            "EZ": 5.5
+          }
+        },
+        {
+          "label": "Hypothèse 5",
+          "results": {
+            "NA": 1,
+            "JLM": 22,
+            "FRo": 2.5,
+            "MT": 2.5,
+            "RG": 15,
+            "DL": 18,
+            "NDA": 3,
+            "MLP": 33,
+            "EZ": 3
+          }
+        }
+      ]
     }
   ]
 }
