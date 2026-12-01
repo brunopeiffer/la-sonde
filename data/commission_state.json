@@ -920,7 +920,16 @@
       "tries": 0,
       "status": "relevée (1 sondage(s) ajouté(s))",
       "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf"
+    },
+    "10405": {
+      "fid": "2431",
+      "title": "10405 Pres IV IFOP 1er decembre",
+      "pub": "2026-12-01",
+      "inst": "IFOP",
+      "tries": 0,
+      "status": "relevée (2 sondage(s) ajouté(s))",
+      "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf"
     }
   },
-  "checked": "2026-12-01T00:05:13.123Z"
+  "checked": "2026-12-01T23:47:23.000Z"
 }

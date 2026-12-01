@@ -1877,6 +1877,180 @@
           }
         }
       ]
+    },
+    {
+      "survey": "20261127_1130_if_ag1",
+      "institute": "IFOP",
+      "sponsor": "LCI, Le Figaro, Sud Radio",
+      "start": "2026-11-27",
+      "end": "2026-11-30",
+      "n": 1694,
+      "round": 1,
+      "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
+      "foundAt": "2026-12-01",
+      "hypotheses": [
+        {
+          "label": "Hypothèse offre élargie",
+          "results": {
+            "NA": 0.5,
+            "JLM": 17,
+            "FRo": 1.5,
+            "MT": 2,
+            "RG": 8,
+            "GA": 3,
+            "EP": 8,
+            "DV": 2,
+            "BR": 3,
+            "DL": 15,
+            "NDA": 1.5,
+            "MLP": 34,
+            "EZ": 2,
+            "NP": 1,
+            "TR": 1.5
+          }
+        },
+        {
+          "label": "Hypothèse avec quatre candidats de la droite et du centre",
+          "results": {
+            "NA": 0.5,
+            "JLM": 17.5,
+            "FRo": 2,
+            "MT": 2,
+            "RG": 8,
+            "GA": 3.5,
+            "EP": 8,
+            "DV": 2,
+            "BR": 3,
+            "DL": 15,
+            "NDA": 1.5,
+            "MLP": 35,
+            "EZ": 2
+          }
+        },
+        {
+          "label": "Hypothèse E. Philippe et D. Lisnard",
+          "results": {
+            "NA": 0.5,
+            "JLM": 17.5,
+            "FRo": 2,
+            "MT": 2.5,
+            "RG": 9.5,
+            "EP": 10,
+            "DV": 2,
+            "DL": 16.5,
+            "NDA": 1.5,
+            "MLP": 36,
+            "EZ": 2
+          }
+        },
+        {
+          "label": "Hypothèse G. Attal candidat unique de la droite et du centre",
+          "results": {
+            "NA": 1.5,
+            "JLM": 20,
+            "FRo": 3.5,
+            "RG": 16,
+            "GA": 13,
+            "NDA": 3,
+            "MLP": 39,
+            "EZ": 4
+          }
+        },
+        {
+          "label": "Hypothèse E. Philippe candidat unique de la droite et du centre",
+          "results": {
+            "NA": 1,
+            "JLM": 20,
+            "FRo": 3,
+            "RG": 13,
+            "EP": 19,
+            "NDA": 3.5,
+            "MLP": 36,
+            "EZ": 4.5
+          }
+        },
+        {
+          "label": "Hypothèse B. Retailleau candidat unique de la droite et du centre",
+          "results": {
+            "NA": 1,
+            "JLM": 21,
+            "FRo": 3.5,
+            "RG": 17,
+            "BR": 13,
+            "NDA": 3.5,
+            "MLP": 37,
+            "EZ": 4
+          }
+        },
+        {
+          "label": "Hypothèse D. Lisnard candidat unique de la droite et du centre",
+          "results": {
+            "NA": 1,
+            "JLM": 20,
+            "FRo": 3,
+            "RG": 14,
+            "DL": 22,
+            "NDA": 2.5,
+            "MLP": 34,
+            "EZ": 3.5
+          }
+        }
+      ]
+    },
+    {
+      "survey": "20261127_1130_if_ag2",
+      "institute": "IFOP",
+      "sponsor": "LCI, Le Figaro, Sud Radio",
+      "start": "2026-11-27",
+      "end": "2026-11-30",
+      "n": 1694,
+      "round": 2,
+      "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
+      "foundAt": "2026-12-01",
+      "hypotheses": [
+        {
+          "label": "Hypothèse J.L. Mélenchon vs. M. Le Pen",
+          "results": {
+            "JLM": 32,
+            "MLP": 68
+          }
+        },
+        {
+          "label": "Hypothèse R. Glucksmann vs. M. Le Pen",
+          "results": {
+            "RG": 41,
+            "MLP": 59
+          }
+        },
+        {
+          "label": "Hypothèse G. Attal vs. M. Le Pen",
+          "results": {
+            "GA": 40,
+            "MLP": 60
+          }
+        },
+        {
+          "label": "Hypothèse E. Philippe vs. M. Le Pen",
+          "results": {
+            "EP": 43,
+            "MLP": 57
+          }
+        },
+        {
+          "label": "Hypothèse B. Retailleau vs. M. Le Pen",
+          "results": {
+            "BR": 39,
+            "MLP": 61
+          }
+        },
+        {
+          "label": "Hypothèse D. Lisnard vs. M. Le Pen",
+          "results": {
+            "DL": 47,
+            "MLP": 53
+          }
+        }
+      ]
     }
   ]
 }
