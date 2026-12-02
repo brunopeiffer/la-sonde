@@ -1,14 +1,5 @@
 {
   "seen": {
-    "10288": {
-      "fid": "2305",
-      "title": "10288 Pres Barometre popularite YOUGOV Huffpost 2 octobre",
-      "pub": "2026-10-02",
-      "inst": "YouGov",
-      "tries": 0,
-      "status": "sans intentions de vote",
-      "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/octobre/10288-pres-barometre-popularite-yougov-huffpost-2-octobre.pdf"
-    },
     "10289": {
       "fid": "2306",
       "title": "10289 Pres Primaire à gauche ELABE 3 octobre",
@@ -931,5 +922,5 @@
       "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf"
     }
   },
-  "checked": "2026-12-01T23:47:23.000Z"
+  "checked": "2026-12-02T09:01:43.681Z"
 }
