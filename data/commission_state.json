@@ -929,7 +929,15 @@
       "tries": 0,
       "status": "sans intentions de vote",
       "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10407-pres-barometre-politique-verian-le-figaro-magazine-2-decembre.pdf"
+    },
+    "10408": {
+      "fid": "2434",
+      "title": "10408 Pres Les Français et les violences dans la campagne électorale et dans les rues ELABE 3 décembre",
+      "pub": "2026-12-03",
+      "inst": "ELABE",
+      "tries": 0,
+      "status": "hors sujet"
     }
   },
-  "checked": "2026-12-03T09:54:58.635Z"
+  "checked": "2026-12-03T13:27:02.890Z"
 }
