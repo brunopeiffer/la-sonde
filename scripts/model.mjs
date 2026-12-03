@@ -300,12 +300,18 @@ function transfers(FR) {
       const X = missing[0]; if (A.results[X] < 2) continue;
       const a = acc[X] || (acc[X] = { n: 0, score: 0, flows: {}, surveys: new Set() });
       a.n++; a.score += A.results[X]; a.surveys.add(A.survey);
-      for (const Y of kb) a.flows[Y] = (a.flows[Y] || 0) + (B.results[Y] - A.results[Y]);
+      // Chaque report est rapporté aux seules paires où le candidat receveur était testé : un candidat
+      // peu testé (ex. entré récemment dans les listes) n'est pas dilué par les paires où il était absent.
+      for (const Y of kb) { const f = a.flows[Y] || (a.flows[Y] = { d: 0, x: 0, n: 0 }); f.d += B.results[Y] - A.results[Y]; f.x += A.results[X]; f.n++; }
     }
   }
   return Object.entries(acc).filter(([, a]) => a.n >= 3).map(([X, a]) => {
     const score = a.score / a.n;
-    const flows = Object.entries(a.flows).map(([Y, s]) => ({ c: Y, pts: round1(s / a.n), pct: Math.round(s / a.n / score * 100) }))
+    let flows = Object.entries(a.flows).filter(([, f]) => f.n >= 3).map(([Y, f]) => ({ c: Y, share: f.d / f.x, n: f.n }));
+    // Les parts viennent de paires différentes : si leur somme dépasse 100 %, on les ramène à 100 %.
+    const pos = flows.reduce((t, f) => t + Math.max(f.share, 0), 0);
+    if (pos > 1) flows.forEach(f => { if (f.share > 0) f.share /= pos; });
+    flows = flows.map(f => ({ c: f.c, pts: round1(f.share * score), pct: Math.round(f.share * 100), pairs: f.n }))
       .filter(f => Math.abs(f.pts) >= 0.2).sort((x, y) => y.pts - x.pts);
     const gained = flows.reduce((s, f) => s + Math.max(f.pts, 0), 0);
     return { c: X, pairs: a.n, surveys: a.surveys.size, score: round1(score), flows, unassigned: round1(Math.max(0, score - gained)) };
@@ -683,16 +689,27 @@ function build() {
     const tested = Object.entries(groups).map(([k, ps]) => ({ k, ps, surveys: new Set(ps.map(p => p.survey)).size }))
       .filter(g => g.surveys >= 2).filter(g => { const cs = g.k.split(','); return !cs.some(c => WITHDRAWN.has(c)) && req.every(r => cs.includes(r)); })
       .map(g => {
-        const cs = g.k.split(','), set = {};
-        for (const c of cs) {
-          let sw = 0, sx = 0;
-          for (const p of g.ps) { const w = p.w * Math.pow(0.5, (FR.lastPoll - p.t) / 21); sw += w; sx += w * (p.results[c] - ((FR.house[c] || {})[p.institute] || 0)); }
-          set[c] = Math.max(0.2, sx / sw);
+        // Écart mesuré DANS la même enquête : score dans cette liste moins score dans la liste la plus large
+        // de la même enquête. On compare ainsi le même échantillon, au même moment, chez le même institut :
+        // ni l'ancienneté des sondages ni les effets instituts ne faussent le résultat, et l'écart
+        // s'applique à la moyenne d'aujourd'hui (et non un niveau parfois vieux de plusieurs semaines).
+        const cs = g.k.split(','), acc = {}, paired = new Set(), gone = {};
+        for (const p of g.ps) {
+          const full = FR.r1.filter(q => q.survey === p.survey && q !== p && Object.keys(q.results).length > cs.length && cs.every(c => c in q.results))
+            .sort((a, b) => Object.keys(b.results).length - Object.keys(a.results).length)[0];
+          if (!full) continue;
+          paired.add(p.survey);
+          const w = p.w * Math.pow(0.5, (FR.lastPoll - p.t) / 45);
+          for (const c of cs) { const a = acc[c] = acc[c] || { sw: 0, sx: 0 }; a.sw += w; a.sx += w * (p.results[c] - full.results[c]); }
+          // Score, dans la liste large, des candidats absents de cette liste : sert à remettre l'écart
+          // à l'échelle d'aujourd'hui (un candidat retiré qui pesait 13 % alors mais 9 % aujourd'hui libère moins de voix).
+          for (const x in full.results) if (!cs.includes(x)) { const a = gone[x] = gone[x] || { sw: 0, sx: 0 }; a.sw += w; a.sx += w * full.results[x]; }
         }
-        const S = Object.values(set).reduce((a, b) => a + b, 0);
-        for (const c in set) set[c] = round1(set[c] * 100 / S);
-        return { cs, set, surveys: g.surveys, last: fromDay(Math.max(...g.ps.map(p => p.t))) };
-      });
+        const delta = {};
+        for (const c in acc) delta[c] = round1(acc[c].sx / acc[c].sw);
+        const goneBy = {}; for (const x in gone) goneBy[x] = round1(gone[x].sx / gone[x].sw);
+        return { cs, delta, gone: goneBy, surveys: paired.size, last: fromDay(Math.max(...g.ps.map(p => p.t))) };
+      }).filter(g => g.surveys >= 2);
     out.whatif = {
       // Simulateur : seulement les candidats suivis (classement). Un nom testé de façon marginale (ex. une seule hypothèse
       // d'un institut) est retiré et ses quelques voix réparties à proportion entre les autres.
