@@ -204,12 +204,21 @@
     const target = keyOf(A);
     // Une liste testée ne compte que si elle exclut bien TOUS les candidats retirés (même les petits),
     // sinon on prendrait des scores mesurés en leur présence.
-    const match = out.size ? W.tested.filter(tl => keyOf(tl.cs) === target && !tl.cs.some(c => out.has(c))).sort((a, b) => b.surveys - a.surveys)[0] || null : null;
+    // Si chaque retrait a déjà ses reports mesurés (avec / sans, sur de nombreuses enquêtes), on s'y tient :
+    // c'est plus solide qu'une liste testée par deux ou trois enquêtes seulement.
+    const allMeasured = [...out].every(x => (D.transfers || []).some(t => t.c === x) || W.base.every(b => b.c !== x));
+    const match = out.size && !allMeasured ? W.tested.filter(tl => keyOf(tl.cs) === target && !tl.cs.some(c => out.has(c))).sort((a, b) => b.surveys - a.surveys)[0] || null : null;
     const level = {};
-    if (match) {
-      const inL = A.filter(c => match.set[c] != null), minor = A.filter(c => match.set[c] == null);
-      const sMin = minor.reduce((a, c) => a + v[c], 0), sL = inL.reduce((a, c) => a + match.set[c], 0);
-      inL.forEach(c => { v[c] = match.set[c] * (100 - sMin) / sL; level[c] = 'poll'; });
+    if (match && match.delta) {
+      // Écart mesuré dans les mêmes enquêtes (avec / sans), appliqué à la moyenne d'aujourd'hui.
+      const B = Object.fromEntries(W.base.map(b => [b.c, b.v]));
+      const inL = A.filter(c => match.delta[c] != null), minor = A.filter(c => match.delta[c] == null);
+      // Mise à l'échelle : les écarts ont été mesurés quand les retirés pesaient « gone » ; aujourd'hui ils pèsent B.
+      const then = Object.values(match.gone || {}).reduce((a, x) => a + x, 0), now = [...out].reduce((a, x) => a + (B[x] || 0), 0);
+      const k = then > 0 ? Math.min(1.5, Math.max(0.5, now / then)) : 1;
+      inL.forEach(c => { v[c] = Math.max(0.1, B[c] + k * match.delta[c]); level[c] = 'poll'; });
+      const sL = inL.reduce((a, c) => a + v[c], 0), sMin = minor.reduce((a, c) => a + v[c], 0);
+      inL.forEach(c => { v[c] *= (100 - sMin) / sL; });
     }
     const rows = W.base.filter(b => !out.has(b.c)).map(b => {
       const gain = v[b.c] - b.v, m = meas[b.c], e = est[b.c];
