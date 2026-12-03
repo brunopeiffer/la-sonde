@@ -1,13 +1,5 @@
 {
   "seen": {
-    "10289": {
-      "fid": "2306",
-      "title": "10289 Pres Primaire à gauche ELABE 3 octobre",
-      "pub": "2026-10-03",
-      "inst": "ELABE",
-      "tries": 0,
-      "status": "hors sujet"
-    },
     "10290": {
       "fid": "2307",
       "title": "10290 Pres blocages des lycées CSA Cnews 4 octobre",
@@ -920,7 +912,24 @@
       "tries": 0,
       "status": "relevée (2 sondage(s) ajouté(s))",
       "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf"
+    },
+    "10406": {
+      "fid": "2432",
+      "title": "10406 Pres Barometre de l'election Vague 1 OPINIONWAY 2 décembre",
+      "pub": "2026-12-02",
+      "inst": "OpinionWay",
+      "tries": 0,
+      "status": "déjà dans la base"
+    },
+    "10407": {
+      "fid": "2433",
+      "title": "10407 Pres Barometre politique VERIAN Le Figaro magazine 2 decembre",
+      "pub": "2026-12-02",
+      "inst": "Verian",
+      "tries": 0,
+      "status": "sans intentions de vote",
+      "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10407-pres-barometre-politique-verian-le-figaro-magazine-2-decembre.pdf"
     }
   },
-  "checked": "2026-12-02T09:01:43.681Z"
+  "checked": "2026-12-03T04:54:35.115Z"
 }
