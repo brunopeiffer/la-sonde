@@ -1,13 +1,5 @@
 {
   "seen": {
-    "10290": {
-      "fid": "2307",
-      "title": "10290 Pres blocages des lycées CSA Cnews 4 octobre",
-      "pub": "2026-10-04",
-      "inst": "CSA",
-      "tries": 0,
-      "status": "hors sujet"
-    },
     "10291": {
       "fid": "2309",
       "title": "10291 Pres Avenir jeunesse IPSOS BVA 6 octobre",
@@ -939,5 +931,5 @@
       "status": "hors sujet"
     }
   },
-  "checked": "2026-12-03T13:27:02.890Z"
+  "checked": "2026-12-04T05:54:11.722Z"
 }
