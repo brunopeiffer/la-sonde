@@ -1,54 +1,5 @@
 {
   "seen": {
-    "10291": {
-      "fid": "2309",
-      "title": "10291 Pres Avenir jeunesse IPSOS BVA 6 octobre",
-      "pub": "2026-10-06",
-      "inst": "Ipsos BVA",
-      "tries": 0,
-      "status": "hors sujet"
-    },
-    "10292": {
-      "fid": "2310",
-      "title": "10292 Pres vote blanc IFOP 6 octobre",
-      "pub": "2026-10-06",
-      "inst": "IFOP",
-      "tries": 0,
-      "status": "déjà dans la base"
-    },
-    "10293": {
-      "fid": "2312",
-      "title": "10293 Pres Questions actu CSA Cnews 7 octobre",
-      "pub": "2026-10-07",
-      "inst": "CSA",
-      "tries": 0,
-      "status": "hors sujet"
-    },
-    "10294": {
-      "fid": "2311",
-      "title": "10294 Pres colère des lyceens ELABE 7 octobre",
-      "pub": "2026-10-07",
-      "inst": "ELABE",
-      "tries": 0,
-      "status": "hors sujet"
-    },
-    "10295": {
-      "fid": "2313",
-      "title": "10295 Pres Mouvement lyceen IFOP TF1 7 octobre",
-      "pub": "2026-10-07",
-      "inst": "IFOP",
-      "tries": 0,
-      "status": "hors sujet"
-    },
-    "10296": {
-      "fid": "2314",
-      "title": "10296 Pres barometre personnalites politiques CLUSTER 17 Le Point 7 octobre",
-      "pub": "2026-10-07",
-      "inst": "Cluster17",
-      "tries": 0,
-      "status": "sans intentions de vote",
-      "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/octobre/10296-pres-barometre-personnalites-politiques-cluster-17-le-point-7-octobre.pdf"
-    },
     "10297": {
       "fid": "2315",
       "title": "10297 Pres Stature présidentielle V6 VERIAN Le Figaro magazine 8 octobre",
@@ -929,7 +880,73 @@
       "inst": "ELABE",
       "tries": 0,
       "status": "hors sujet"
+    },
+    "10409": {
+      "fid": "2438",
+      "title": "10409 Pres les violences dans la campagne ODOXA 3 decembre",
+      "pub": "2026-12-03",
+      "inst": "ODOXA",
+      "tries": 0,
+      "status": "hors sujet"
+    },
+    "10410": {
+      "fid": "2439",
+      "title": "10410 Pres La fonction publique ELABE 3 decembre",
+      "pub": "2026-12-03",
+      "inst": "ELABE",
+      "tries": 0,
+      "status": "hors sujet"
+    },
+    "10411": {
+      "fid": "2440",
+      "title": "10411 Pres Observatoire politique ELABE 3 decembre",
+      "pub": "2026-12-03",
+      "inst": "ELABE",
+      "tries": 0,
+      "status": "hors sujet"
+    },
+    "10412": {
+      "fid": "2442",
+      "title": "10412 Pres Barometre politique YOUGOV Le HuffPost 3 décembre",
+      "pub": "2026-12-03",
+      "inst": "YouGov",
+      "tries": 0,
+      "status": "sans intentions de vote",
+      "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10412-pres-barometre-politique-yougov-le-huffpost-3-decembre.pdf"
+    },
+    "10413": {
+      "fid": "2441",
+      "title": "10413 Pres Pression proches CSA 4 decembre",
+      "pub": "2026-12-04",
+      "inst": "CSA",
+      "tries": 0,
+      "status": "hors sujet"
+    },
+    "10414": {
+      "fid": "2443",
+      "title": "10414 Pres IV TOLUNA HARRIS INTERACTIVE RTL 6 decembre",
+      "pub": "2026-12-06",
+      "inst": "Toluna Harris Interactive",
+      "tries": 0,
+      "status": "relevée (2 sondage(s) ajouté(s))",
+      "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10414-pres-iv-toluna-harris-interactive-rtl-6-decembre.pdf"
+    },
+    "10415": {
+      "fid": "2444",
+      "title": "10415 Pres Enquete électorale V4 IPSOS BVA 6 décembre",
+      "pub": "2026-12-06",
+      "inst": "Ipsos BVA",
+      "tries": 0,
+      "status": "hors sujet"
+    },
+    "10416": {
+      "fid": "2445",
+      "title": "10416 Pres rapports PR et presse politique presidentielle IFOP Les Echos 3 décembre",
+      "pub": "2026-12-03",
+      "inst": "IFOP",
+      "tries": 0,
+      "status": "hors sujet"
     }
   },
-  "checked": "2026-12-04T09:09:45.001Z"
+  "checked": "2026-12-07T16:55:05.717Z"
 }

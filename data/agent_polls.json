@@ -2051,6 +2051,153 @@
           }
         }
       ]
+    },
+    {
+      "survey": "20261202_1203_to_ag1",
+      "institute": "Toluna Harris Interactive",
+      "sponsor": "M6, RTL, L'Express",
+      "start": "2026-12-02",
+      "end": "2026-12-03",
+      "n": 2103,
+      "round": 1,
+      "source": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10414-pres-iv-toluna-harris-interactive-rtl-6-decembre.pdf",
+      "foundAt": "2026-12-07",
+      "hypotheses": [
+        {
+          "label": "Hypothèse Gabriel Attal, Édouard Philippe et Marine Tondelier",
+          "results": {
+            "NA": 1,
+            "JLM": 17,
+            "FRo": 1,
+            "MT": 1,
+            "RG": 9,
+            "GA": 5,
+            "EP": 6,
+            "DV": 2,
+            "DL": 16,
+            "BR": 4,
+            "NDA": 1,
+            "MLP": 31,
+            "EZ": 5,
+            "TR": 1
+          }
+        },
+        {
+          "label": "Hypothèse Gabriel Attal et Édouard Philippe",
+          "results": {
+            "NA": 1,
+            "JLM": 17,
+            "FRo": 1,
+            "RG": 10,
+            "GA": 5,
+            "EP": 6,
+            "DV": 2,
+            "DL": 16,
+            "BR": 4,
+            "NDA": 1,
+            "MLP": 31,
+            "EZ": 5,
+            "TR": 1
+          }
+        },
+        {
+          "label": "Hypothèse Édouard Philippe et Marine Tondelier",
+          "results": {
+            "NA": 1,
+            "JLM": 18,
+            "FRo": 1,
+            "MT": 1,
+            "RG": 10,
+            "EP": 8,
+            "DV": 2,
+            "DL": 18,
+            "BR": 3,
+            "NDA": 1,
+            "MLP": 32,
+            "EZ": 4,
+            "TR": 1
+          }
+        },
+        {
+          "label": "Hypothèse Édouard Philippe",
+          "results": {
+            "NA": 1,
+            "JLM": 18,
+            "FRo": 2,
+            "RG": 10,
+            "EP": 8,
+            "DV": 2,
+            "DL": 17,
+            "BR": 4,
+            "NDA": 1,
+            "MLP": 32,
+            "EZ": 4,
+            "TR": 1
+          }
+        },
+        {
+          "label": "Hypothèse Gabriel Attal et Marine Tondelier",
+          "results": {
+            "NA": 1,
+            "JLM": 17,
+            "FRo": 2,
+            "MT": 1,
+            "RG": 11,
+            "GA": 6,
+            "DV": 2,
+            "DL": 16,
+            "BR": 5,
+            "NDA": 1,
+            "MLP": 33,
+            "EZ": 4,
+            "TR": 1
+          }
+        },
+        {
+          "label": "Hypothèse Gabriel Attal",
+          "results": {
+            "NA": 1,
+            "JLM": 18,
+            "FRo": 2,
+            "RG": 11,
+            "GA": 6,
+            "DV": 2,
+            "DL": 17,
+            "BR": 4,
+            "NDA": 1,
+            "MLP": 33,
+            "EZ": 4,
+            "TR": 1
+          }
+        }
+      ]
+    },
+    {
+      "survey": "20261202_1203_to_ag2",
+      "institute": "Toluna Harris Interactive",
+      "sponsor": "M6, RTL, L'Express",
+      "start": "2026-12-02",
+      "end": "2026-12-03",
+      "n": 2103,
+      "round": 2,
+      "source": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10414-pres-iv-toluna-harris-interactive-rtl-6-decembre.pdf",
+      "foundAt": "2026-12-07",
+      "hypotheses": [
+        {
+          "label": "Hypothèse Marine Le Pen et Jean-Luc Mélenchon",
+          "results": {
+            "MLP": 69,
+            "JLM": 31
+          }
+        },
+        {
+          "label": "Hypothèse Marine Le Pen et David Lisnard",
+          "results": {
+            "MLP": 50,
+            "DL": 50
+          }
+        }
+      ]
     }
   ]
 }
