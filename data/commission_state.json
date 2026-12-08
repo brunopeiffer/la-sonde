@@ -1,34 +1,10 @@
 {
   "seen": {
-    "10297": {
-      "fid": "2315",
-      "title": "10297 Pres Stature présidentielle V6 VERIAN Le Figaro magazine 8 octobre",
-      "pub": "2026-10-08",
-      "inst": "Verian",
-      "tries": 0,
-      "status": "hors sujet"
-    },
-    "10298": {
-      "fid": "2316",
-      "title": "10298 Pres mouvement lycées ODOXA 8 octobre",
-      "pub": "2026-10-08",
-      "inst": "ODOXA",
-      "tries": 0,
-      "status": "hors sujet"
-    },
     "10299": {
       "fid": "2318",
       "title": "10299 Pres Propos M. Bardella IFOP LCI 9 octobre",
       "pub": "2026-10-09",
       "inst": "IFOP",
-      "tries": 0,
-      "status": "hors sujet"
-    },
-    "10300": {
-      "fid": "2317",
-      "title": "10300 Pres Suivi potentiel electoral TOLUNA HARRIS INTERACTIVE L'Opinion 8 octobre",
-      "pub": "2026-10-08",
-      "inst": "Toluna Harris Interactive",
       "tries": 0,
       "status": "hors sujet"
     },
@@ -946,7 +922,15 @@
       "inst": "IFOP",
       "tries": 0,
       "status": "hors sujet"
+    },
+    "10417": {
+      "fid": "2446",
+      "title": "10417 Pres Observatoire de l'alimentation IFOP Darwin nutrition 7 decembre",
+      "pub": "2026-12-07",
+      "inst": "IFOP",
+      "tries": 0,
+      "status": "hors sujet"
     }
   },
-  "checked": "2026-12-07T16:55:05.717Z"
+  "checked": "2026-12-08T00:31:36.460Z"
 }
