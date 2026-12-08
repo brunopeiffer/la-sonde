@@ -930,7 +930,16 @@
       "inst": "IFOP",
       "tries": 0,
       "status": "hors sujet"
+    },
+    "10419": {
+      "fid": "2447",
+      "title": "10419 Pres IV ODOXA 8 decembre",
+      "pub": "2026-12-08",
+      "inst": "ODOXA",
+      "tries": 0,
+      "status": "sans intentions de vote",
+      "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10419-pres-iv-odoxa-8-decembre.pdf"
     }
   },
-  "checked": "2026-12-08T00:31:36.460Z"
+  "checked": "2026-12-08T16:37:39.326Z"
 }
