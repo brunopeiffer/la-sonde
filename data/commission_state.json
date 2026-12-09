@@ -1,13 +1,5 @@
 {
   "seen": {
-    "10299": {
-      "fid": "2318",
-      "title": "10299 Pres Propos M. Bardella IFOP LCI 9 octobre",
-      "pub": "2026-10-09",
-      "inst": "IFOP",
-      "tries": 0,
-      "status": "hors sujet"
-    },
     "10301": {
       "fid": "2319",
       "title": "10301 Pres CSA Cnews 10 octobre",
@@ -32,14 +24,6 @@
       "tries": 0,
       "status": "sans intentions de vote",
       "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/octobre/10303-pres-barometre-ipsos-bva-la-tribune-dimanche-10-octobre.pdf"
-    },
-    "10304": {
-      "fid": "2320",
-      "title": "10304 Pres Primaire PS TOLUNA HARRIS INTERACTIVE 9 octobre",
-      "pub": "2026-10-09",
-      "inst": "Toluna Harris Interactive",
-      "tries": 0,
-      "status": "hors sujet"
     },
     "10305": {
       "fid": "2321",
@@ -941,5 +925,5 @@
       "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10419-pres-iv-odoxa-8-decembre.pdf"
     }
   },
-  "checked": "2026-12-08T22:24:48.788Z"
+  "checked": "2026-12-09T18:53:57.359Z"
 }
