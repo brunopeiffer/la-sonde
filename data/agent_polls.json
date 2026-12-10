@@ -2198,6 +2198,137 @@
           }
         }
       ]
+    },
+    {
+      "survey": "20261207_1209_if_ag1",
+      "institute": "IFOP",
+      "sponsor": "LCI, Sud Radio",
+      "start": "2026-12-07",
+      "end": "2026-12-09",
+      "n": 1884,
+      "round": 1,
+      "source": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf",
+      "foundAt": "2026-12-10",
+      "hypotheses": [
+        {
+          "label": "Hypothèse offre élargie",
+          "results": {
+            "JLM": 18,
+            "FRo": 2,
+            "MT": 1.5,
+            "RG": 10,
+            "GA": 3,
+            "EP": 7,
+            "DV": 1.5,
+            "BR": 2,
+            "DL": 17,
+            "NDA": 1.5,
+            "MLP": 31,
+            "EZ": 3,
+            "NP": 1,
+            "TR": 1.5
+          }
+        },
+        {
+          "label": "Hypothèse avec quatre candidats de la droite et du centre",
+          "results": {
+            "NA": 0.5,
+            "JLM": 18.5,
+            "FRo": 2,
+            "RG": 11,
+            "GA": 3,
+            "EP": 7,
+            "DV": 2,
+            "BR": 2,
+            "DL": 18,
+            "NDA": 1,
+            "MLP": 32,
+            "EZ": 3
+          }
+        },
+        {
+          "label": "Hypothèse E. Philippe et D. Lisnard",
+          "results": {
+            "NA": 0.5,
+            "JLM": 18.5,
+            "FRo": 2,
+            "RG": 12,
+            "EP": 9,
+            "DV": 3,
+            "DL": 19,
+            "NDA": 1,
+            "MLP": 32,
+            "EZ": 3
+          }
+        },
+        {
+          "label": "Hypothèse E. Philippe candidat unique de la droite et du centre",
+          "results": {
+            "NA": 1,
+            "JLM": 20,
+            "FRo": 3.5,
+            "RG": 15.5,
+            "EP": 17,
+            "NDA": 3,
+            "MLP": 35,
+            "EZ": 5
+          }
+        },
+        {
+          "label": "Hypothèse D. Lisnard candidat unique de la droite et du centre",
+          "results": {
+            "NA": 0.5,
+            "JLM": 21,
+            "FRo": 3,
+            "RG": 15,
+            "DL": 23,
+            "NDA": 2,
+            "MLP": 32,
+            "EZ": 3.5
+          }
+        }
+      ]
+    },
+    {
+      "survey": "20261207_1209_if_ag2",
+      "institute": "IFOP",
+      "sponsor": "LCI, Sud Radio",
+      "start": "2026-12-07",
+      "end": "2026-12-09",
+      "n": 1884,
+      "round": 2,
+      "source": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf",
+      "foundAt": "2026-12-10",
+      "hypotheses": [
+        {
+          "label": "Hypothèse J.L. Mélenchon vs. M. Le Pen",
+          "results": {
+            "JLM": 33,
+            "MLP": 67
+          }
+        },
+        {
+          "label": "Hypothèse R. Glucksmann vs. M. Le Pen",
+          "results": {
+            "RG": 44,
+            "MLP": 56
+          }
+        },
+        {
+          "label": "Hypothèse E. Philippe vs. M. Le Pen",
+          "results": {
+            "EP": 43,
+            "MLP": 57
+          }
+        },
+        {
+          "label": "Hypothèse D. Lisnard vs. M. Le Pen",
+          "results": {
+            "DL": 50,
+            "MLP": 50
+          }
+        }
+      ]
     }
   ]
 }

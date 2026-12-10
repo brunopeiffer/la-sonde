@@ -906,7 +906,41 @@
       "tries": 0,
       "status": "sans intentions de vote",
       "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10419-pres-iv-odoxa-8-decembre.pdf"
+    },
+    "10420": {
+      "fid": "2453",
+      "title": "10420 Pres Potentiel électoral TOLUNA HARRIS INTERACTIVE 10 décembre",
+      "pub": "2026-12-10",
+      "inst": "Toluna Harris Interactive",
+      "tries": 0,
+      "status": "hors sujet"
+    },
+    "10421": {
+      "fid": "2451",
+      "title": "10421 Pres Creches dans les espaces publics CSA Europe 1 10 decembre",
+      "pub": "2026-12-10",
+      "inst": "CSA",
+      "tries": 0,
+      "status": "hors sujet"
+    },
+    "10422": {
+      "fid": "2452",
+      "title": "10422 Pres rapports de force 2nd tour ODOXA 10 décembre",
+      "pub": "2026-12-10",
+      "inst": "ODOXA",
+      "tries": 0,
+      "status": "sans intentions de vote",
+      "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10422-pres-rapports-de-force-2nd-tour-odoxa-10-decembre.pdf"
+    },
+    "10423": {
+      "fid": "2454",
+      "title": "10423 Pres IV IFOP LCI 10 décembre",
+      "pub": "2026-12-10",
+      "inst": "IFOP",
+      "tries": 0,
+      "status": "relevée (2 sondage(s) ajouté(s))",
+      "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf"
     }
   },
-  "checked": "2026-12-10T01:30:48.196Z"
+  "checked": "2026-12-10T20:48:52.638Z"
 }
