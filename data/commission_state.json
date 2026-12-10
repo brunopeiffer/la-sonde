@@ -1,13 +1,5 @@
 {
   "seen": {
-    "10301": {
-      "fid": "2319",
-      "title": "10301 Pres CSA Cnews 10 octobre",
-      "pub": "2026-10-10",
-      "inst": "CSA",
-      "tries": 0,
-      "status": "hors sujet"
-    },
     "10302": {
       "fid": "2338",
       "title": "10302 Pres YOUGOV LInternaute 15 octobre",
@@ -15,15 +7,6 @@
       "inst": "YouGov",
       "tries": 0,
       "status": "hors sujet"
-    },
-    "10303": {
-      "fid": "2322",
-      "title": "10303 Pres Barometre IPSOS BVA La Tribune Dimanche 10 octobre",
-      "pub": "2026-10-10",
-      "inst": "Ipsos BVA",
-      "tries": 0,
-      "status": "sans intentions de vote",
-      "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/octobre/10303-pres-barometre-ipsos-bva-la-tribune-dimanche-10-octobre.pdf"
     },
     "10305": {
       "fid": "2321",
@@ -925,5 +908,5 @@
       "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10419-pres-iv-odoxa-8-decembre.pdf"
     }
   },
-  "checked": "2026-12-09T18:53:57.359Z"
+  "checked": "2026-12-10T01:30:48.196Z"
 }
