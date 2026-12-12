@@ -948,7 +948,15 @@
       "inst": "Cluster17",
       "tries": 0,
       "status": "hors sujet"
+    },
+    "10428": {
+      "fid": "2458",
+      "title": "10428 Pres Les Occitans et la laïcité IFOP Le Midi Libre 11 décembre",
+      "pub": "2026-12-11",
+      "inst": "IFOP",
+      "tries": 0,
+      "status": "hors sujet"
     }
   },
-  "checked": "2026-12-12T04:12:21.860Z"
+  "checked": "2026-12-12T20:41:26.817Z"
 }
