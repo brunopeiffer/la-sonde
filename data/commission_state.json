@@ -8,26 +8,10 @@
       "tries": 0,
       "status": "hors sujet"
     },
-    "10305": {
-      "fid": "2321",
-      "title": "10305 Pres IV TOLUNA HARRIS INTERACTIVE 12 octobre",
-      "pub": "2026-10-12",
-      "inst": "Toluna Harris Interactive",
-      "tries": 0,
-      "status": "déjà dans la base"
-    },
     "10306": {
       "fid": "2360",
       "title": "10306 Pres evolutions carrieres IFOP 13 octobre",
       "pub": "2026-10-13",
-      "inst": "IFOP",
-      "tries": 0,
-      "status": "hors sujet"
-    },
-    "10307": {
-      "fid": "2323",
-      "title": "10307 Pres pouvoir achat IFOP Le Figaro 12 octobre",
-      "pub": "2026-10-12",
       "inst": "IFOP",
       "tries": 0,
       "status": "hors sujet"
@@ -966,5 +950,5 @@
       "status": "hors sujet"
     }
   },
-  "checked": "2026-12-11T21:54:50.067Z"
+  "checked": "2026-12-12T04:12:21.860Z"
 }
