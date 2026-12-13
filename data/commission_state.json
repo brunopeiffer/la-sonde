@@ -8,14 +8,6 @@
       "tries": 0,
       "status": "hors sujet"
     },
-    "10306": {
-      "fid": "2360",
-      "title": "10306 Pres evolutions carrieres IFOP 13 octobre",
-      "pub": "2026-10-13",
-      "inst": "IFOP",
-      "tries": 0,
-      "status": "hors sujet"
-    },
     "10308": {
       "fid": "2324",
       "title": "10308 Pres IA et élection VERIAN LHemcicycle 14 octobre",
@@ -958,5 +950,5 @@
       "status": "hors sujet"
     }
   },
-  "checked": "2026-12-12T20:41:26.817Z"
+  "checked": "2026-12-13T02:55:20.067Z"
 }
