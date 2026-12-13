@@ -948,7 +948,15 @@
       "inst": "IFOP",
       "tries": 0,
       "status": "hors sujet"
+    },
+    "10430": {
+      "fid": "2459",
+      "title": "10430 Pres Les Français et l'élection présidentielle ELABE 12 décembre",
+      "pub": "2026-12-12",
+      "inst": "ELABE",
+      "tries": 0,
+      "status": "hors sujet"
     }
   },
-  "checked": "2026-12-13T02:55:20.067Z"
+  "checked": "2026-12-13T19:52:37.697Z"
 }
