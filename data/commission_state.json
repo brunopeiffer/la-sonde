@@ -8,59 +8,11 @@
       "tries": 0,
       "status": "hors sujet"
     },
-    "10308": {
-      "fid": "2324",
-      "title": "10308 Pres IA et élection VERIAN LHemcicycle 14 octobre",
-      "pub": "2026-10-14",
-      "inst": "Verian",
-      "tries": 0,
-      "status": "hors sujet"
-    },
-    "10309": {
-      "fid": "2326",
-      "title": "10309 Pres IFOP 14 octobre",
-      "pub": "2026-10-14",
-      "inst": "IFOP",
-      "tries": 0,
-      "status": "hors sujet"
-    },
-    "10310": {
-      "fid": "2325",
-      "title": "10310 Pres IV ODOXA 14 octobre",
-      "pub": "2026-10-14",
-      "inst": "ODOXA",
-      "tries": 0,
-      "status": "déjà dans la base"
-    },
-    "10311": {
-      "fid": "2328",
-      "title": "10311 Pres laïcite et fait religieux IFOP 14 octobre",
-      "pub": "2026-10-14",
-      "inst": "IFOP",
-      "tries": 0,
-      "status": "hors sujet"
-    },
-    "10312": {
-      "fid": "2329",
-      "title": "10312 Pres Peuple de droite IFOP Valeurs actuelles 14 octobre",
-      "pub": "2026-10-14",
-      "inst": "IFOP",
-      "tries": 0,
-      "status": "hors sujet"
-    },
     "10313": {
       "fid": "2330",
       "title": "10313 Pres blocus lycées CSA JDD 15 octobre",
       "pub": "2026-10-15",
       "inst": "CSA",
-      "tries": 0,
-      "status": "hors sujet"
-    },
-    "10314": {
-      "fid": "2327",
-      "title": "10314 Pres climat politique post primaire PS PP IFOP LCI 14 octobre",
-      "pub": "2026-10-14",
-      "inst": "IFOP",
       "tries": 0,
       "status": "hors sujet"
     },
@@ -958,5 +910,5 @@
       "status": "hors sujet"
     }
   },
-  "checked": "2026-12-13T19:52:37.697Z"
+  "checked": "2026-12-14T02:28:58.871Z"
 }
