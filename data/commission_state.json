@@ -1,70 +1,5 @@
 {
   "seen": {
-    "10302": {
-      "fid": "2338",
-      "title": "10302 Pres YOUGOV LInternaute 15 octobre",
-      "pub": "2026-10-15",
-      "inst": "YouGov",
-      "tries": 0,
-      "status": "hors sujet"
-    },
-    "10313": {
-      "fid": "2330",
-      "title": "10313 Pres blocus lycées CSA JDD 15 octobre",
-      "pub": "2026-10-15",
-      "inst": "CSA",
-      "tries": 0,
-      "status": "hors sujet"
-    },
-    "10315": {
-      "fid": "2331",
-      "title": "10315 Pres La fête de l'entreprise IFOP 15 octobre",
-      "pub": "2026-10-15",
-      "inst": "IFOP",
-      "tries": 0,
-      "status": "hors sujet"
-    },
-    "10316": {
-      "fid": "2332",
-      "title": "10316 Pres soirée Marine Le Pen CSA Cnews 15 octobre",
-      "pub": "2026-10-15",
-      "inst": "CSA",
-      "tries": 0,
-      "status": "hors sujet"
-    },
-    "10318": {
-      "fid": "2333",
-      "title": "10318 Pres Presitrack V3 OPINIONWAY 15 octobre",
-      "pub": "2026-10-15",
-      "inst": "OpinionWay",
-      "tries": 0,
-      "status": "hors sujet"
-    },
-    "10319": {
-      "fid": "2347",
-      "title": "10319 Pres IV OPINIONWAY Cnews 15 octobre",
-      "pub": "2026-10-15",
-      "inst": "OpinionWay",
-      "tries": 0,
-      "status": "relevée (1 sondage(s) ajouté(s))",
-      "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/octobre/10319-pres-iv-opinionway-cnews-15-octobre.pdf"
-    },
-    "10320": {
-      "fid": "2335",
-      "title": "10320 Pres Budget 2027 ODOXA 15 octobre",
-      "pub": "2026-10-15",
-      "inst": "ODOXA",
-      "tries": 0,
-      "status": "hors sujet"
-    },
-    "10321": {
-      "fid": "2336",
-      "title": "10321 Pres Rapport à la République V2 IFOP 15 octobre",
-      "pub": "2026-10-15",
-      "inst": "IFOP",
-      "tries": 0,
-      "status": "hors sujet"
-    },
     "10322": {
       "fid": "2337",
       "title": "10322 Pres mobilisations sociales ELABE 16 octobre",
@@ -910,5 +845,5 @@
       "status": "hors sujet"
     }
   },
-  "checked": "2026-12-14T22:26:51.473Z"
+  "checked": "2026-12-15T08:40:08.892Z"
 }
