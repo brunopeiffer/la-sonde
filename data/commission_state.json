@@ -835,7 +835,31 @@
       "inst": "ELABE",
       "tries": 0,
       "status": "hors sujet"
+    },
+    "10431": {
+      "fid": "2461",
+      "title": "10431 Pres Barometre politique ODOXA 15 decembre",
+      "pub": "2026-12-15",
+      "inst": "ODOXA",
+      "tries": 2,
+      "status": "pending"
+    },
+    "10432": {
+      "fid": "2460",
+      "title": "10432 Pres Le regard des Français sur David Lisnard IFOP 15 decembre",
+      "pub": "2026-12-15",
+      "inst": "IFOP",
+      "tries": 0,
+      "status": "hors sujet"
+    },
+    "10433": {
+      "fid": "2462",
+      "title": "10433 Pres IV OPINIONWAY Cnews 15 decembre",
+      "pub": "2026-12-15",
+      "inst": "OpinionWay",
+      "tries": 2,
+      "status": "pending"
     }
   },
-  "checked": "2026-12-16T05:02:31.911Z"
+  "checked": "2026-12-16T15:57:20.424Z"
 }
