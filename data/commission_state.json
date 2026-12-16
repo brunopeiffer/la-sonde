@@ -820,6 +820,14 @@
       "tries": 0,
       "status": "hors sujet"
     },
+    "10427": {
+      "fid": "2463",
+      "title": "10427 Pres Barometre politique YOUGOV L'Internaute 14 décembre",
+      "pub": "2026-12-14",
+      "inst": "YouGov",
+      "tries": 2,
+      "status": "pending"
+    },
     "10428": {
       "fid": "2458",
       "title": "10428 Pres Les Occitans et la laïcité IFOP Le Midi Libre 11 décembre",
@@ -841,7 +849,7 @@
       "title": "10431 Pres Barometre politique ODOXA 15 decembre",
       "pub": "2026-12-15",
       "inst": "ODOXA",
-      "tries": 2,
+      "tries": 3,
       "status": "pending"
     },
     "10432": {
@@ -857,9 +865,9 @@
       "title": "10433 Pres IV OPINIONWAY Cnews 15 decembre",
       "pub": "2026-12-15",
       "inst": "OpinionWay",
-      "tries": 2,
+      "tries": 3,
       "status": "pending"
     }
   },
-  "checked": "2026-12-16T15:57:20.424Z"
+  "checked": "2026-12-16T20:17:25.799Z"
 }
