@@ -9,15 +9,6 @@
       "status": "relevée (1 sondage(s) ajouté(s))",
       "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/octobre/10323-pres-iv-yougov-le-huffpost-18-octobre.pdf"
     },
-    "10324": {
-      "fid": "2339",
-      "title": "10324 Pres IV ELABE 17 octobre",
-      "pub": "2026-10-17",
-      "inst": "ELABE",
-      "tries": 0,
-      "status": "relevée (2 sondage(s) ajouté(s))",
-      "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/octobre/10324-pres-iv-elabe-17-octobre.pdf"
-    },
     "10325": {
       "fid": "2341",
       "title": "10325 Pres Focus droite et centre CLUSTER17 Le Point 18 octobre",
@@ -825,7 +816,7 @@
       "title": "10427 Pres Barometre politique YOUGOV L'Internaute 14 décembre",
       "pub": "2026-12-14",
       "inst": "YouGov",
-      "tries": 2,
+      "tries": 3,
       "status": "pending"
     },
     "10428": {
@@ -866,8 +857,40 @@
       "pub": "2026-12-15",
       "inst": "OpinionWay",
       "tries": 3,
+      "status": "déjà dans la base"
+    },
+    "10434": {
+      "fid": "2467",
+      "title": "10434 Pres IV IFOP 16 decembre",
+      "pub": "2026-12-16",
+      "inst": "IFOP",
+      "tries": 0,
+      "status": "déjà dans la base"
+    },
+    "10435": {
+      "fid": "2465",
+      "title": "10435 Pres Déchéance de nationalité CSA Cnews 17 décembre",
+      "pub": "2026-12-17",
+      "inst": "CSA",
+      "tries": 0,
+      "status": "hors sujet"
+    },
+    "10436": {
+      "fid": "2464",
+      "title": "10436 Pres IV YOUGOV Le HuffPost 17 décembre",
+      "pub": "2026-12-17",
+      "inst": "YouGov",
+      "tries": 2,
       "status": "pending"
+    },
+    "10438": {
+      "fid": "2466",
+      "title": "10438 Pres Conflits intergénérationnels ELABE 17 décembre",
+      "pub": "2026-12-17",
+      "inst": "ELABE",
+      "tries": 0,
+      "status": "hors sujet"
     }
   },
-  "checked": "2026-12-16T20:17:25.799Z"
+  "checked": "2026-12-17T11:38:11.857Z"
 }
