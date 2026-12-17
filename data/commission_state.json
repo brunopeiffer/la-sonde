@@ -880,7 +880,7 @@
       "title": "10436 Pres IV YOUGOV Le HuffPost 17 décembre",
       "pub": "2026-12-17",
       "inst": "YouGov",
-      "tries": 2,
+      "tries": 3,
       "status": "pending"
     },
     "10438": {
@@ -892,5 +892,5 @@
       "status": "hors sujet"
     }
   },
-  "checked": "2026-12-17T11:38:11.857Z"
+  "checked": "2026-12-17T17:13:27.478Z"
 }
