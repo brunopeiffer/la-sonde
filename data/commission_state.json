@@ -1,23 +1,5 @@
 {
   "seen": {
-    "10323": {
-      "fid": "2346",
-      "title": "10323 Pres IV Yougov Le HuffPost 18 octobre",
-      "pub": "2026-10-18",
-      "inst": "YouGov",
-      "tries": 1,
-      "status": "relevée (1 sondage(s) ajouté(s))",
-      "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/octobre/10323-pres-iv-yougov-le-huffpost-18-octobre.pdf"
-    },
-    "10325": {
-      "fid": "2341",
-      "title": "10325 Pres Focus droite et centre CLUSTER17 Le Point 18 octobre",
-      "pub": "2026-10-18",
-      "inst": "Cluster17",
-      "tries": 0,
-      "status": "relevée (1 sondage(s) ajouté(s))",
-      "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/octobre/10325-pres-focus-droite-et-centre-cluster17-le-point-18-octobre.pdf"
-    },
     "10326": {
       "fid": "2342",
       "title": "10326 Pres Tableau de bord des personnalites IFOP 20 octobre",
@@ -827,6 +809,14 @@
       "tries": 0,
       "status": "hors sujet"
     },
+    "10429": {
+      "fid": "2468",
+      "title": "10429 Pres Le piège du présent VARDAXOGLOU ADVISORY 17 decembre",
+      "pub": "2026-12-17",
+      "inst": null,
+      "tries": 0,
+      "status": "hors sujet"
+    },
     "10430": {
       "fid": "2459",
       "title": "10430 Pres Les Français et l'élection présidentielle ELABE 12 décembre",
@@ -890,7 +880,15 @@
       "inst": "ELABE",
       "tries": 0,
       "status": "hors sujet"
+    },
+    "10439": {
+      "fid": "2469",
+      "title": "10439 Pres Les Français et les discussions pendant les fêtes ODOXA 17 décembre",
+      "pub": "2026-12-17",
+      "inst": "ODOXA",
+      "tries": 0,
+      "status": "hors sujet"
     }
   },
-  "checked": "2026-12-17T21:15:48.308Z"
+  "checked": "2026-12-18T11:14:40.443Z"
 }
