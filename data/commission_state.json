@@ -861,7 +861,7 @@
       "title": "10441 Pres Barometre IPSOS BVA La Tribune du dimanche 19 décembre",
       "pub": "2026-12-19",
       "inst": "Ipsos BVA",
-      "tries": 2,
+      "tries": 3,
       "status": "pending"
     },
     "10442": {
@@ -869,9 +869,9 @@
       "title": "10442 Pres IV TOLUNA HARRIS INTERACTIVE 20 décembre",
       "pub": "2026-12-20",
       "inst": "Toluna Harris Interactive",
-      "tries": 2,
+      "tries": 3,
       "status": "pending"
     }
   },
-  "checked": "2026-12-21T10:34:14.152Z"
+  "checked": "2026-12-21T12:54:40.777Z"
 }
