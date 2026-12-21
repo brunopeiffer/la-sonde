@@ -1,21 +1,5 @@
 {
   "seen": {
-    "10328": {
-      "fid": "2345",
-      "title": "10328 Pres Attentes reformes IFOP 21 octobre",
-      "pub": "2026-10-21",
-      "inst": "IFOP",
-      "tries": 0,
-      "status": "hors sujet"
-    },
-    "10329": {
-      "fid": "2349",
-      "title": "10329 Pres Manifestations du 17 octobre et violences ELABE 21 octobre",
-      "pub": "2026-10-21",
-      "inst": "ELABE",
-      "tries": 0,
-      "status": "hors sujet"
-    },
     "10330": {
       "fid": "2350",
       "title": "10330 Pres droit animal IFOP 22 octobre",
@@ -871,7 +855,23 @@
       "inst": "ODOXA",
       "tries": 0,
       "status": "hors sujet"
+    },
+    "10441": {
+      "fid": "2471",
+      "title": "10441 Pres Barometre IPSOS BVA La Tribune du dimanche 19 décembre",
+      "pub": "2026-12-19",
+      "inst": "Ipsos BVA",
+      "tries": 1,
+      "status": "pending"
+    },
+    "10442": {
+      "fid": "2470",
+      "title": "10442 Pres IV TOLUNA HARRIS INTERACTIVE 20 décembre",
+      "pub": "2026-12-20",
+      "inst": "Toluna Harris Interactive",
+      "tries": 1,
+      "status": "pending"
     }
   },
-  "checked": "2026-12-20T20:34:40.440Z"
+  "checked": "2026-12-21T10:30:45.886Z"
 }
