@@ -570,17 +570,37 @@ function build() {
   const T = transfers(FR);
   const POS = readJSON(P('data/positions.json'));
   const { cal, calib } = calibrate(Object.fromEntries(base.set.map(x => [x.c, x.share])), T, POS);
-  const cur = Object.fromEntries(base.set.map(x => [x.c, x.share]));
-  for (const a of [...added].sort((x, y) => y.v - x.v)) {
-    const cs = Object.keys(cur), tot = cs.reduce((s, c) => s + cur[c], 0);
+  // Niveaux d'AUJOURD'HUI : la liste de base ne sert qu'à savoir qui est sur le bulletin. Les parts de cette liste
+  // (souvent mesurées il y a plusieurs semaines) sont remplacées par l'estimation actuelle « si tous étaient candidats »
+  // quand elle existe, sinon par la moyenne actuelle ; puis ramenées à 100.
+  const FB = fullBallot(FR, standings);
+  const nowV = c => { const r = FB && FB.rows.find(x => x.c === c); if (r) return r.v; const s = standings.find(x => x.c === c); return s ? s.v : null; };
+  const cur = Object.fromEntries(base.set.map(x => [x.c, nowV(x.c) ?? x.share]));
+  { const t = Object.values(cur).reduce((a, b) => a + b, 0); for (const c in cur) cur[c] *= 100 / t; }
+  for (const a0 of [...added].map(a => ({ ...a, v: nowV(a.c) ?? a.v })).sort((x, y) => y.v - x.v)) { const a = a0;
+    // Les candidats dont l'estimation « si tous étaient candidats » existe tiennent déjà compte de cet ajout : on n'y touche pas.
+    const anch = c => FB && FB.rows.some(x => x.c === c);
+    const cs = Object.keys(cur).filter(c => !anch(c)), tot = cs.reduce((s, c) => s + cur[c], 0);
     const pa = POS.positions[a.c];
     const k = cs.map(c => pa != null && POS.positions[c] != null ? Math.pow(cur[c], cal.alpha) * Math.exp(-Math.abs(pa - POS.positions[c]) / cal.lambda) : 0);
     const sk = k.reduce((s, x) => s + x, 0);
     cs.forEach((c, i) => {
       const w = sk ? cal.abst * cur[c] / tot + (1 - cal.abst) * k[i] / sk : cur[c] / tot;
-      cur[c] = Math.max(0.2, cur[c] - a.v * w);
+      cur[c] = Math.max(0.2, cur[c] - (anch(a.c) ? Math.min(a.v, cs.reduce((t, x) => t + cur[x], 0) * 0.3) : a.v) * w);
     });
     cur[a.c] = a.v;
+  }
+  // Quand l'estimation « si tous étaient candidats » existe (régression sur toutes les listes, effets d'enquête fixes),
+  // elle fixe directement les grands candidats ; les autres déclarés gardent leur moyenne, réduite pour tenir dans
+  // ce qui reste (réduction plafonnée à 30 %), puis l'ensemble est ramené à 100.
+  if (FB && FB.rows.length) {
+    const ids = [...new Set([...base.set.map(x => x.c), ...added.map(a => a.c)])].filter(c => !WITHDRAWN.has(c));
+    const fixed = Object.fromEntries(FB.rows.filter(r => ids.includes(r.c)).map(r => [r.c, r.v]));
+    const others = ids.filter(c => !(c in fixed)).map(c => [c, nowV(c) ?? cur[c] ?? 0]);
+    const sf = Object.values(fixed).reduce((a, b) => a + b, 0), so = others.reduce((a, [, v]) => a + v, 0);
+    const k = so > 0 ? Math.max(0.7, Math.min(1, (100 - sf) / so)) : 1;
+    for (const c in cur) delete cur[c];
+    Object.assign(cur, fixed); for (const [c, v] of others) cur[c] = v * k;
   }
   const S0 = Object.values(cur).reduce((x, y) => x + y, 0);
   const allScen = { key: 'all', label: { fr: 'Tous les candidats déclarés', en: 'All declared candidates', de: 'Alle erklärten Kandidaten', es: 'Todos los candidatos declarados', it: 'Tutti i candidati dichiarati' }, model: true,
@@ -661,7 +681,7 @@ function build() {
     concerns: readJSON(P('data/concerns.json')),
     ballot: ballotDependence(FR.r1, FR.lastPoll),
     pulse: latestAndEmerging(FR.r1, standings),
-    fullBallot: fullBallot(FR, standings),
+    fullBallot: FB,
     certainty: fs.existsSync(P('data/certainty.json')) ? readJSON(P('data/certainty.json')) : null,
     newsletter: { formUrl: (cfg.newsletter || {}).formUrl || '' },
     summary: null

@@ -6,7 +6,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import { readJSON, writeJSON } from './lib.mjs';
-import { buildPosts, BY_DAY, dayIndex, parisDate } from './social.mjs';
+import { buildPosts, BY_DAY, ALT, dayIndex, parisDate } from './social.mjs';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const P = (...a) => path.join(ROOT, ...a);
@@ -33,7 +33,9 @@ const recent = (st.history || []).filter(h => (now - Date.parse(h.at)) / 864e5 <
 
 // Format du jour, puis les suivants si celui-ci manque de données ou se répète.
 const posts = buildPosts(D, now);
-const order = FORMAT ? [FORMAT] : [0, 1, 2, 3, 4, 5, 6].map(k => BY_DAY[(dayIndex(now) + k) % 7]);
+const odd = Math.floor((now - Date.UTC(2026, 0, 5)) / (7 * 864e5)) % 2 === 1;
+const fmtOf = k => { const f = BY_DAY[k % 7]; return odd && ALT[f] ? ALT[f] : f; };
+const order = FORMAT ? [FORMAT] : [...new Set([0, 1, 2, 3, 4, 5, 6].flatMap(k => [fmtOf(dayIndex(now) + k)]).concat(Object.values(ALT)))];
 let key, post;
 for (const k of order) {
   const p = posts[k];

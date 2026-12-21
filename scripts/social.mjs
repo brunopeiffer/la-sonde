@@ -1,9 +1,9 @@
 // La Sonde — le post du jour pour les réseaux : un format différent chaque jour de la semaine,
 // chacun avec son texte et sa propre image (1200 × 630), et jamais deux fois le même texte.
-//   lundi    : le classement (carte du jour)          vendredi : il y a cinq ans (2022 à la même date)
-//   mardi    : les duels de second tour               samedi   : focus sur un candidat (rotation hebdomadaire)
-//   mercredi : qui ira au second tour ? (probabilités) dimanche : effet institut (rotation hebdomadaire)
-//   jeudi    : où iraient ses électeurs ? (reports mesurés, rotation)
+//   dimanche : la course (courbes)                    jeudi    : la course (courbes)
+//   lundi    : le classement (carte du jour)          vendredi : reports de voix / il y a cinq ans (une semaine sur deux)
+//   mardi    : les duels de second tour               samedi   : focus candidat / effet institut (une semaine sur deux)
+//   mercredi : qui ira au second tour ? (probabilités)
 // Un format sans données (ou dont le texte a déjà été publié récemment) cède la place au suivant.
 import { readJSON, themeSvg } from './lib.mjs';
 const CFG = (() => { try { return readJSON(new URL('../config.json', import.meta.url).pathname); } catch { return {}; } })();
@@ -61,6 +61,45 @@ export function buildPosts(D, now = new Date()) {
       text: `📊 Présidentielle 2027, moyenne des sondages :\n${top}\n\n${head}`, link: `${base}/`, png: 'site/share/carte-du-jour.png',
       alt: `Moyenne des sondages de la présidentielle 2027 au ${asOf} : ` + (() => { const d = D.standings.filter(s => s.declared); const t = d.filter(s => s.v >= 5); return (t.length >= 4 ? t : d.slice(0, 4)).slice(0, 8); })().map(x => `${C(x.c).name} ${f1(x.v)} %`).join(', ') + '.'
     };
+  }
+
+  // 1 bis. Dimanche et jeudi — la course, jour après jour (courbes des 3 derniers mois, candidats déclarés à 5 % et plus)
+  if (D.series && D.days?.length) {
+    const d = D.standings.filter(s => s.declared), t5 = d.filter(s => s.v >= 5);
+    const ids = (t5.length >= 4 ? t5 : d.slice(0, 4)).slice(0, 7).map(s => s.c).filter(c => D.series[c]);
+    const n = D.days.length, from = Math.max(0, n - 46);   // pas de 2 jours : 46 points ≈ 3 mois
+    const days = D.days.slice(from);
+    const vals = ids.flatMap(c => D.series[c].v.slice(from)).filter(v => v != null);
+    if (ids.length >= 2 && vals.length > 20) {
+      const hi = Math.ceil((Math.max(...vals) + 2) / 5) * 5, lo = Math.max(0, Math.floor((Math.min(...vals) - 2) / 5) * 5);
+      const X0 = 90, X1 = 930, Y0 = 180, Y1 = 555;
+      const X = k => X0 + k / (days.length - 1) * (X1 - X0), Y = v => Y1 - (v - lo) / (hi - lo) * (Y1 - Y0);
+      let grid = '';
+      for (let v = lo; v <= hi; v += 5) grid += `<line x1="${X0}" y1="${Y(v)}" x2="${X1}" y2="${Y(v)}" stroke="#e6dfd4" stroke-width="1.5"/><text x="${X0 - 12}" y="${Y(v) + 6}" font-size="16" fill="#7d788c" text-anchor="end">${v}</text>`;
+      const months = days.map((dd, k) => ({ k, m: dd.slice(0, 7), day: +dd.slice(8, 10) })).filter((x, i, a) => i > 0 && x.m !== a[i - 1].m);
+      grid += months.map(x => `<text x="${X(x.k)}" y="${Y1 + 26}" font-size="16" fill="#7d788c" text-anchor="middle">${new Date(days[x.k] + 'T12:00:00Z').toLocaleDateString('fr-FR', { month: 'short' })}</text>`).join('');
+      const ends = [];
+      const lines = ids.map(c => {
+        const ser = D.series[c].v.slice(from), pts = ser.map((v, k) => v == null ? null : `${X(k).toFixed(1)},${Y(v).toFixed(1)}`).filter(Boolean);
+        let k = ser.length - 1; while (k >= 0 && ser[k] == null) k--;
+        if (k >= 0) ends.push({ c, v: ser[k], x: X(k), y: Y(ser[k]) });
+        return `<polyline points="${pts.join(' ')}" fill="none" stroke="${C(c).color}" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>`;
+      }).join('');
+      // Étiquettes de fin de ligne, écartées pour ne pas se chevaucher
+      ends.sort((a, b) => a.y - b.y); for (let i = 1; i < ends.length; i++) if (ends[i].y - ends[i - 1].ly < 30) ends[i].ly = ends[i - 1].ly + 30; else ends[i].ly = ends[i].y; if (ends[0]) ends[0].ly = ends[0].ly ?? ends[0].y;
+      ends.forEach(e => { if (e.ly == null) e.ly = e.y; });
+      const over = ends.length ? ends[ends.length - 1].ly - (Y1 + 6) : 0; if (over > 0) ends.forEach(e => { e.ly -= over; });
+      const labels = ends.map(e => `<circle cx="${e.x}" cy="${e.y}" r="7" fill="${C(e.c).color}"/><text x="${X1 + 22}" y="${e.ly + 7}" font-size="21" font-weight="800" fill="#15131f">${f1(e.v)}</text><text x="${X1 + 82}" y="${e.ly + 7}" font-size="21" font-weight="600" fill="#15131f">${esc(C(e.c).short)}</text>`).join('');
+      // Texte : le classement, puis le plus gros mouvement sur 30 jours parmi ces candidats
+      const rows = ids.map(c => D.standings.find(s => s.c === c)).filter(Boolean);
+      const mover = rows.filter(s => s.d30 != null).sort((a, b) => Math.abs(b.d30) - Math.abs(a.d30))[0];
+      posts.course = {
+        text: `📈 La course, jour après jour : la moyenne des sondages sur trois mois.\n` + rows.slice(0, 5).map(s => `${C(s.c).short} ${f1(s.v)} %`).join(' · ')
+          + (mover && Math.abs(mover.d30) >= 1 ? `\n\nPlus gros mouvement en 30 jours : ${C(mover.c).short}, ${sg(mover.d30)} pt.` : ''),
+        link: `${base}/#course`, svg: frame({ kicker: 'La course', title: 'La moyenne des sondages, jour après jour', body: grid + lines + labels, note: `Trois derniers mois, au ${asOf} · moyenne lissée, corrigée des effets instituts` }),
+        alt: `Courbes de la moyenne des sondages sur trois mois, au ${asOf} : ` + rows.map(s => `${C(s.c).name} ${f1(s.v)} %`).join(', ') + '.'
+      };
+    }
   }
 
   // 2. Mardi — les duels de second tour
@@ -200,7 +239,10 @@ export function buildPosts(D, now = new Date()) {
 }
 
 // Ordre des formats selon le jour (0 = dimanche … 6 = samedi), heure de Paris.
-export const BY_DAY = ['instituts', 'classement', 'duels', 'qualif', 'reports', 'y2022', 'focus'];
+// La course passe deux fois par semaine (dimanche et jeudi) ; reports / 2022 alternent le vendredi,
+// focus / effet institut le samedi, une semaine sur deux.
+export const BY_DAY = ['course', 'classement', 'duels', 'qualif', 'course', 'reports', 'focus'];
+export const ALT = { reports: 'y2022', focus: 'instituts' };
 export function dayIndex(now = new Date()) {
   const wd = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Paris', weekday: 'short' }).format(now);
   return ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].indexOf(wd);
