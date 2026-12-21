@@ -29,6 +29,13 @@
       "en": "The Socialist mayor of Saint-Ouen announced on RMC and BFMTV that he is giving up the presidential run and now backs Raphaël Glucksmann.",
       "source": "https://www.cnews.fr/france/2026-12-03/presidentielle-2027-le-socialiste-karim-bouamrane-retire-sa-candidature-1965507",
       "agent": true
+    },
+    {
+      "id": "MT",
+      "date": "2026-12-13",
+      "fr": "Marine Tondelier renonce à sa candidature : les Écologistes soutiennent Jean-Luc Mélenchon",
+      "en": "Marine Tondelier withdraws: the Greens back Jean-Luc Mélenchon",
+      "source": "https://fr.euronews.com/2026/12/13/presidentielle-2027-les-ecologistes-se-rangent-derriere-melenchon"
     }
   ],
   "declarations": [
@@ -75,5 +82,5 @@
       }
     }
   ],
-  "lastCheck": "2026-12-18"
+  "lastCheck": "2026-12-21"
 }
