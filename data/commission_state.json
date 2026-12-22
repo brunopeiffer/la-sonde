@@ -1,21 +1,5 @@
 {
   "seen": {
-    "10330": {
-      "fid": "2350",
-      "title": "10330 Pres droit animal IFOP 22 octobre",
-      "pub": "2026-10-22",
-      "inst": "IFOP",
-      "tries": 0,
-      "status": "hors sujet"
-    },
-    "10331": {
-      "fid": "2348",
-      "title": "10331 Pres Les violences du 17 octobre ODOXA 22 octobre",
-      "pub": "2026-10-22",
-      "inst": "ODOXA",
-      "tries": 0,
-      "status": "hors sujet"
-    },
     "10332": {
       "fid": "2351",
       "title": "10332 Pres IV TOLUNA HARRIS INTERACTIVE 23 octobre",
@@ -24,39 +8,6 @@
       "tries": 0,
       "status": "relevée (2 sondage(s) ajouté(s))",
       "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/octobre/10332-pres-iv-toluna-harris-interactive-23-octobre.pdf"
-    },
-    "10333": {
-      "fid": "2352",
-      "title": "10333 Pres IV OPINIONWAY Cnews 22 octobre",
-      "pub": "2026-10-22",
-      "inst": "OpinionWay",
-      "tries": 0,
-      "status": "relevée (2 sondage(s) ajouté(s))",
-      "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/octobre/10333-pres-iv-opinionway-cnews-22-octobre.pdf"
-    },
-    "10334": {
-      "fid": "2353",
-      "title": "10334 Pres aides sociales CSA Cnews 22 octobre",
-      "pub": "2026-10-22",
-      "inst": "CSA",
-      "tries": 0,
-      "status": "hors sujet"
-    },
-    "10335": {
-      "fid": "2354",
-      "title": "10335 Pres etat urgence CSA Cnews 22 octobre",
-      "pub": "2026-10-22",
-      "inst": "CSA",
-      "tries": 0,
-      "status": "hors sujet"
-    },
-    "10336": {
-      "fid": "2355",
-      "title": "10336 Pres immigration violences urbaines CSA Cnews 22 octobre",
-      "pub": "2026-10-22",
-      "inst": "CSA",
-      "tries": 0,
-      "status": "hors sujet"
     },
     "10337": {
       "fid": "2356",
@@ -856,6 +807,14 @@
       "tries": 0,
       "status": "hors sujet"
     },
+    "10440": {
+      "fid": "2473",
+      "title": "10440 Pres Indices de popularite PR PM IFOP L'Opinion 21 decembre",
+      "pub": "2026-12-21",
+      "inst": "IFOP",
+      "tries": 0,
+      "status": "hors sujet"
+    },
     "10441": {
       "fid": "2471",
       "title": "10441 Pres Barometre IPSOS BVA La Tribune du dimanche 19 décembre",
@@ -871,7 +830,15 @@
       "inst": "Toluna Harris Interactive",
       "tries": 3,
       "status": "pending"
+    },
+    "10443": {
+      "fid": "2472",
+      "title": "10443 Pres Baromètre image RN VERIAN Le Monde 18 décembre",
+      "pub": "2026-12-18",
+      "inst": "Verian",
+      "tries": 0,
+      "status": "hors sujet"
     }
   },
-  "checked": "2026-12-21T20:14:46.733Z"
+  "checked": "2026-12-22T12:38:15.786Z"
 }
