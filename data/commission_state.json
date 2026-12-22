@@ -829,7 +829,7 @@
       "pub": "2026-12-20",
       "inst": "Toluna Harris Interactive",
       "tries": 3,
-      "status": "pending"
+      "status": "déjà dans la base"
     },
     "10443": {
       "fid": "2472",
@@ -840,5 +840,5 @@
       "status": "hors sujet"
     }
   },
-  "checked": "2026-12-22T12:38:15.786Z"
+  "checked": "2026-12-22T17:58:19.988Z"
 }
