@@ -1,14 +1,5 @@
 {
   "seen": {
-    "10332": {
-      "fid": "2351",
-      "title": "10332 Pres IV TOLUNA HARRIS INTERACTIVE 23 octobre",
-      "pub": "2026-10-23",
-      "inst": "Toluna Harris Interactive",
-      "tries": 0,
-      "status": "relevée (2 sondage(s) ajouté(s))",
-      "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/octobre/10332-pres-iv-toluna-harris-interactive-23-octobre.pdf"
-    },
     "10337": {
       "fid": "2356",
       "title": "10337 Pres indices popularite executif CSA JDD 24 octobre",
@@ -840,5 +831,5 @@
       "status": "hors sujet"
     }
   },
-  "checked": "2026-12-22T17:58:19.988Z"
+  "checked": "2026-12-23T12:14:30.979Z"
 }
