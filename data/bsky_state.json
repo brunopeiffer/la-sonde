@@ -1,16 +1,11 @@
 {
-  "day": "2026-12-23",
+  "day": "2026-12-24",
   "asOf": "2026-12-17",
   "lastSurvey": "20261215_1217_hi",
-  "postedAt": "2026-12-23T12:14:46.506Z",
-  "uri": "at://did:plc:lex3hqga4vdth7qlhbfwbtue/app.bsky.feed.post/3n5dk6rox2426",
-  "format": "qualif",
+  "postedAt": "2026-12-24T12:22:52.554Z",
+  "uri": "at://did:plc:lex3hqga4vdth7qlhbfwbtue/app.bsky.feed.post/3n5g346mi6r2f",
+  "format": "course",
   "history": [
-    {
-      "at": "2026-11-19T14:23:38.054Z",
-      "format": "reports",
-      "hash": "425e7e98c5e2"
-    },
     {
       "at": "2026-11-20T13:58:51.528Z",
       "format": "y2022",
@@ -155,6 +150,11 @@
       "at": "2026-12-23T12:14:46.506Z",
       "format": "qualif",
       "hash": "308027533753"
+    },
+    {
+      "at": "2026-12-24T12:22:52.554Z",
+      "format": "course",
+      "hash": "288ac80b9181"
     }
   ]
 }

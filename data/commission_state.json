@@ -1,22 +1,5 @@
 {
   "seen": {
-    "10337": {
-      "fid": "2356",
-      "title": "10337 Pres indices popularite executif CSA JDD 24 octobre",
-      "pub": "2026-10-24",
-      "inst": "CSA",
-      "tries": 0,
-      "status": "hors sujet"
-    },
-    "10338": {
-      "fid": "2357",
-      "title": "10338 Pres IV IPSOS BVA Le Parisien 24 octobre",
-      "pub": "2026-10-24",
-      "inst": "Ipsos BVA",
-      "tries": 0,
-      "status": "relevée (1 sondage(s) ajouté(s))",
-      "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/octobre/10338-pres-iv-ipsos-bva-le-parisien-24-octobre.pdf"
-    },
     "10339": {
       "fid": "2358",
       "title": "10339 Pres IV CLUSTER17 Politico 26 octobre",
@@ -831,5 +814,5 @@
       "status": "hors sujet"
     }
   },
-  "checked": "2026-12-23T17:54:36.111Z"
+  "checked": "2026-12-24T12:22:37.111Z"
 }
