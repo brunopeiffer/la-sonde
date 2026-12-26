@@ -1,14 +1,5 @@
 {
   "seen": {
-    "10339": {
-      "fid": "2358",
-      "title": "10339 Pres IV CLUSTER17 Politico 26 octobre",
-      "pub": "2026-10-26",
-      "inst": "Cluster17",
-      "tries": 0,
-      "status": "relevée (1 sondage(s) ajouté(s))",
-      "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/octobre/10339-pres-iv-cluster17-politico-26-octobre.pdf"
-    },
     "10340": {
       "fid": "2359",
       "title": "10340 Pres Barometre politique ODOXA 27 octobre",
@@ -763,7 +754,7 @@
       "pub": "2026-12-17",
       "inst": "YouGov",
       "tries": 3,
-      "status": "pending"
+      "status": "déjà dans la base"
     },
     "10438": {
       "fid": "2466",
@@ -814,5 +805,5 @@
       "status": "hors sujet"
     }
   },
-  "checked": "2026-12-25T17:46:04.497Z"
+  "checked": "2026-12-26T11:38:06.402Z"
 }
