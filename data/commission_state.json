@@ -1,21 +1,5 @@
 {
   "seen": {
-    "10341": {
-      "fid": "2367",
-      "title": "10341 Pres niche parlementaire LFI THI 28 octobre",
-      "pub": "2026-10-28",
-      "inst": null,
-      "tries": 0,
-      "status": "hors sujet"
-    },
-    "10342": {
-      "fid": "2362",
-      "title": "10342 Pres revendications mobilisations sociales ELABE 28 octobre",
-      "pub": "2026-10-28",
-      "inst": "ELABE",
-      "tries": 0,
-      "status": "hors sujet"
-    },
     "10343": {
       "fid": "2363",
       "title": "10343 Pres Logement IPSOS BVA Le Figaro immobilier 29 octobre",
@@ -796,5 +780,5 @@
       "status": "hors sujet"
     }
   },
-  "checked": "2026-12-27T17:23:02.221Z"
+  "checked": "2026-12-28T14:09:19.626Z"
 }
