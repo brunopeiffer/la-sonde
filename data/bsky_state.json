@@ -1,16 +1,11 @@
 {
-  "day": "2026-12-28",
+  "day": "2026-12-29",
   "asOf": "2026-12-17",
   "lastSurvey": "20261215_1217_hi",
-  "postedAt": "2026-12-28T14:09:35.340Z",
-  "uri": "at://did:plc:lex3hqga4vdth7qlhbfwbtue/app.bsky.feed.post/3n5qcwotr5v2p",
-  "format": "classement",
+  "postedAt": "2026-12-29T13:28:36.481Z",
+  "uri": "at://did:plc:lex3hqga4vdth7qlhbfwbtue/app.bsky.feed.post/3n5sr4dixjf26",
+  "format": "duels",
   "history": [
-    {
-      "at": "2026-11-25T15:33:32.916Z",
-      "format": "qualif",
-      "hash": "0bf9f9677952"
-    },
     {
       "at": "2026-11-26T15:07:55.063Z",
       "format": "reports",
@@ -155,6 +150,11 @@
       "at": "2026-12-28T14:09:35.340Z",
       "format": "classement",
       "hash": "7ee94ca37291"
+    },
+    {
+      "at": "2026-12-29T13:28:36.481Z",
+      "format": "duels",
+      "hash": "f5c6bbc2b92a"
     }
   ]
 }

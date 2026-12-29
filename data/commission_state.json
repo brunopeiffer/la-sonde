@@ -1,21 +1,5 @@
 {
   "seen": {
-    "10343": {
-      "fid": "2363",
-      "title": "10343 Pres Logement IPSOS BVA Le Figaro immobilier 29 octobre",
-      "pub": "2026-10-29",
-      "inst": "Ipsos BVA",
-      "tries": 0,
-      "status": "hors sujet"
-    },
-    "10344": {
-      "fid": "2364",
-      "title": "10344 Pres Mobilisation lycéens annonces du gouvernement ODOXA 29 octobre",
-      "pub": "2026-10-29",
-      "inst": "ODOXA",
-      "tries": 0,
-      "status": "hors sujet"
-    },
     "10345": {
       "fid": "2365",
       "title": "10345 Pres Barometre de confiance TOLUNA HARRIS INTERACTIVE LCI 30 octobre",
@@ -778,7 +762,31 @@
       "inst": "Verian",
       "tries": 0,
       "status": "hors sujet"
+    },
+    "10444": {
+      "fid": "2476",
+      "title": "10444 Pres Baromètre exécutif CSA 26 decembre",
+      "pub": "2026-12-26",
+      "inst": "CSA",
+      "tries": 0,
+      "status": "hors sujet"
+    },
+    "10445": {
+      "fid": "2475",
+      "title": "10445 Pres TOP 50 des personnalités CSA 26 decembre",
+      "pub": "2026-12-26",
+      "inst": "CSA",
+      "tries": 0,
+      "status": "hors sujet"
+    },
+    "10446": {
+      "fid": "2474",
+      "title": "10446 Pres Baromètre confiance politique TOLUNA HARRIS INTERACTIVE 24 décembre",
+      "pub": "2026-12-24",
+      "inst": "Toluna Harris Interactive",
+      "tries": 0,
+      "status": "hors sujet"
     }
   },
-  "checked": "2026-12-28T21:30:01.672Z"
+  "checked": "2026-12-29T13:28:12.104Z"
 }
