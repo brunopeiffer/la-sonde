@@ -1,22 +1,5 @@
 {
   "seen": {
-    "10345": {
-      "fid": "2365",
-      "title": "10345 Pres Barometre de confiance TOLUNA HARRIS INTERACTIVE LCI 30 octobre",
-      "pub": "2026-10-30",
-      "inst": "Toluna Harris Interactive",
-      "tries": 0,
-      "status": "sans intentions de vote",
-      "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/octobre/10345-pres-barometre-de-confiance-toluna-harris-interactive-lci-30-octobre.pdf"
-    },
-    "10346": {
-      "fid": "2366",
-      "title": "10346 Pres autodefense commerçants CSA Cnews 30 octobre",
-      "pub": "2026-10-30",
-      "inst": "CSA",
-      "tries": 0,
-      "status": "hors sujet"
-    },
     "10347": {
       "fid": "2368",
       "title": "10347 Pres accompagnement fin de vie IFOP 2 novembre",
@@ -786,7 +769,15 @@
       "inst": "Toluna Harris Interactive",
       "tries": 0,
       "status": "hors sujet"
+    },
+    "10447": {
+      "fid": "2477",
+      "title": "10447 Pres classement des personnalités préférées IFOP 30 décembre",
+      "pub": "2026-12-30",
+      "inst": "IFOP",
+      "tries": 0,
+      "status": "hors sujet"
     }
   },
-  "checked": "2026-12-29T18:50:14.315Z"
+  "checked": "2026-12-30T12:46:38.227Z"
 }
