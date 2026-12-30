@@ -698,6 +698,14 @@
       "tries": 3,
       "status": "déjà dans la base"
     },
+    "10437": {
+      "fid": "2478",
+      "title": "10437 Pres Regard des Français sur la transmission IFOP Valeurs actuelles 24 décembre",
+      "pub": "2026-12-24",
+      "inst": "IFOP",
+      "tries": 0,
+      "status": "hors sujet"
+    },
     "10438": {
       "fid": "2466",
       "title": "10438 Pres Conflits intergénérationnels ELABE 17 décembre",
@@ -779,5 +787,5 @@
       "status": "hors sujet"
     }
   },
-  "checked": "2026-12-30T12:46:38.227Z"
+  "checked": "2026-12-30T18:27:00.899Z"
 }
