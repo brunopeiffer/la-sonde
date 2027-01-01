@@ -1,7 +1,7 @@
 {
-  "lastRun": "2026-12-25",
-  "month": "2026-12",
-  "spentUsd": 0.41,
+  "lastRun": "2027-01-01",
+  "month": "2027-01",
+  "spentUsd": 0.114,
   "blockedDomains": [
     "bfmtv.com",
     "challenges.fr",
@@ -23,5 +23,5 @@
     "rtl.fr",
     "tf1info.fr"
   ],
-  "lastSearch": "2026-12-25"
+  "lastSearch": "2027-01-01"
 }

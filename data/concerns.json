@@ -97,6 +97,21 @@
             "environnement": 26
           },
           "agent": true
+        },
+        {
+          "date": "2026-12-17",
+          "field": "Du 16 au 17 décembre 2026",
+          "n": 1000,
+          "source": "https://www.ipsos.com/sites/default/files/ct/news/documents/2026-12/Ipsos-bva-CESI-La-Tribune-Dimanche-Barometre-Politique-decembre-2026.pdf",
+          "values": {
+            "pouvoir_achat": 49,
+            "systeme_social": 42,
+            "dette": 33,
+            "delinquance": 29,
+            "environnement": 26,
+            "immigration": 25
+          },
+          "agent": true
         }
       ]
     }
